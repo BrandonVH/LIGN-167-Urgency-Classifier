@@ -1,0 +1,501 @@
+sentence,urgent-content,urgent-tone,urgent
+Just a gentle reminder about our meeting next week.,False,False,False
+I hope you're having a great day! I wanted to share some thoughts on our last discussion.,False,False,False
+"When you have a moment, could you take a look at the draft I sent over?",False,False,False
+Just checking in to see if you had any feedback on the report we submitted.,False,False,False
+"If it's convenient for you, I would love to chat about the project's progress.",False,False,False
+"No rush, but let me know when you're available to discuss the next steps.",False,False,False
+I wanted to share this article with you; it connects nicely to our topic.,False,False,False
+Feel free to reach out whenever you want to go over the presentation.,False,False,False
+I’m looking forward to our coffee catch-up next Friday!,False,False,False
+It's a joy to collaborate with you on this project; let's set up a time to brainstorm.,False,False,False
+"Whenever you get a chance, I'd love your thoughts on the new design.",False,False,False
+Please drop me a line whenever you’re free to continue our discussion.,False,False,False
+Let's make sure we touch base about the upcoming deadlines but no pressure!,False,False,False
+I found some resources that might be useful for our next project; happy to share when you’re free.,False,False,False
+I just wanted to see how you're doing with the project; I'm here if you need anything.,False,False,False
+"Whenever you are ready, we can touch base about the next steps in the project.",False,False,False
+I admire the work you've done so far on this; great job!,False,False,False
+Drop me a message when you have time; I'd like to collaborate on the presentation.,False,False,False
+The team has made great progress; looking forward to hearing your thoughts!,False,False,False
+I was just thinking about our last conversation and wanted to see how you felt about it.,False,False,False
+"There's no hurry on this, but I'd love to hear your opinion on the presentation.",False,False,False
+"I discovered a few more insights for the project; when you have a breather, I can share them.",False,False,False
+It's been a pleasure working with you; let’s plan another catch-up soon.,False,False,False
+I appreciate your efforts on this; let’s chat when it’s convenient for you.,False,False,False
+I came across an interesting case study related to our work; I can share it anytime.,False,False,False
+"When you have a moment, consider giving some thoughts on my last email.",False,False,False
+I hope all is well with you; let’s regroup when you have time next week.,False,False,False
+Just a friendly nudge about our earlier exchange; looking forward to your reply.,False,False,False
+"Whenever you can, I’d love to discuss the upcoming milestones together.",False,False,False
+There's a chance to improve our workflow; I can elaborate when you're ready.,False,False,False
+I hope this email finds you well; I’d love to hear your thoughts.,False,False,False
+Take your time with the project; I'm here if you have any questions.,False,False,False
+"No need to rush, I just wanted to touch base regarding our plans ahead.",False,False,False
+I really appreciate your perspective on this matter; feel free to share when you can.,False,False,False
+Looking forward to our next meeting; let me know if you need anything before then.,False,False,False
+I think we’re on a good path; let’s reconvene when you have a moment to chat.,False,False,False
+I found an interesting topic for our next discussion; feel free to reach out when ready.,False,False,False
+"No rush, just wanted to check how things are progressing on your end.",False,False,False
+I value your input; can we plan a more in-depth chat next week?,False,False,False
+"Whenever you're ready, I’d love to get your thoughts on the proposals.",False,False,False
+It's great working together; let's keep the momentum going without pressure.,False,False,False
+No worries on the timeline; I’m just here to support you with whatever you need.,False,False,False
+I appreciate your hard work on this project; let’s celebrate our progress soon.,False,False,False
+"If you need assistance, don’t hesitate to reach out; I’m here to help.",False,False,False
+Take your time reviewing the materials; I’m available for questions anytime.,False,False,False
+Looking forward to hearing your thoughts when you have a spare moment.,False,False,False
+We’re in good shape with this project; no rush on feedback!,False,False,False
+I truly value your insights; let’s connect as soon as you have a free moment.,False,False,False
+"When you get a chance, I'd love to hear your perspective on the situation.",False,False,False
+Just a quick reminder that our meeting is scheduled for next Tuesday.,False,False,False
+"When you get a chance, could you review the draft I sent last week?",False,False,False
+"I wanted to let you know that the project deadline is coming up, but I believe we’re on track.",False,False,False
+I came across an interesting article and thought you might find it helpful.,False,False,False
+Feel free to reach out whenever you have time to discuss next steps.,False,False,False
+The team has made some good progress on the presentation for next month’s conference.,False,False,False
+"If you have a moment, could you provide feedback on my latest report?",False,False,False
+I’ve attached the notes from our last meeting for you to look over at your convenience.,False,False,False
+Hope you’re having a great day! Let me know if you need anything.,False,False,False
+I just wanted to check in about the status of the budget proposal for the Q2.,False,False,False
+"No rush, but I’d appreciate your thoughts on the updates I made to the website.",False,False,False
+Just a friendly note to see if you had thoughts on the new marketing strategy.,False,False,False
+Remember to take your time with the research; there’s no immediate deadline.,False,False,False
+"When you have a spare moment, we could brainstorm ideas for the upcoming campaign.",False,False,False
+Could you please review the report before our meeting next week?,False,False,True
+I wanted to remind you about the upcoming deadline for the project submission.,False,False,True
+Don't forget to send out the invitations for the event by the end of this month.,False,False,True
+It would be great if we could finalize the details of our discussion by Friday.,False,False,True
+Please check the attached files when you get a chance this week.,False,False,True
+Just a friendly reminder to update the team on your progress.,False,False,True
+"Let me know when you're free to discuss the new strategy, no rush.",False,False,True
+Could you confirm your attendance at the workshop next Thursday?,False,False,True
+Please remind everyone to bring their own materials for the seminar.,False,False,True
+"If you have a moment, please send me the latest data for our analysis.",False,False,True
+Quick note: the team needs your feedback on the draft by next Wednesday.,False,False,True
+"No hurry, but I'd appreciate your thoughts on the latest proposal when convenient.",False,False,True
+Can you please provide your input on the presentation by the end of this week?,False,False,True
+I'd love to touch base about the new project at your earliest convenience.,False,False,True
+"Feel free to look over the attached document; it’s not pressing, just let me know when.",False,False,True
+"Just wanted to give you a heads up about the upcoming team outing, mark your calendars!",False,False,True
+If you could prioritize checking the emails this week that would be helpful.,False,False,True
+"When you have a chance, could you finalize those details we discussed?",False,False,True
+Please don’t forget to submit your expense reports within the next few days.,False,False,True
+It would be helpful to get your approval on the budget proposal before our next meeting.,False,False,True
+Let’s make sure to catch up sometime soon about our goals for the next quarter.,False,False,True
+"If possible, could you give feedback on the recent changes to the project outline?",False,False,True
+This is just a gentle nudge to remind you about the report due next month.,False,False,True
+"At your convenience, can you take a look at the schedule and get back to me?",False,False,True
+Just wanted to check in and see if you've had time to think about my last email.,False,False,True
+"Whenever you get a moment, I'd love to go over the agenda for the next call.",False,False,True
+"If you could draft a response for the client this week, that would be fantastic.",False,False,True
+"No rush, but I’d appreciate your thoughts on the new design when you can.",False,False,True
+Looking forward to your insights on the new marketing plan this week.,False,False,True
+"If you could confirm the location for our meeting by tomorrow, it would help our planning.",False,False,True
+"When you are able, please take a look at the proposal for our next phase.",False,False,True
+"I just wanted to touch base regarding our plans for next month, let me know what works.",False,False,True
+Could you please remind the team about the training session scheduled for Tuesday?,False,False,True
+"If you have any spare time, I’d appreciate your advice on a couple of matters.",False,False,True
+A reminder to check your schedule and let me know when you’re available for a chat.,False,False,True
+"Whenever you're ready, I would love to hear your thoughts on the manuscript.",False,False,True
+"Please keep in mind the submission deadline is fast approaching, so do check in!",False,False,True
+Can you take a moment this week to assess the client feedback we received?,False,False,True
+It's important to review our quarterly goals; let’s set a time at your earliest chance.,False,False,True
+"I appreciate your help with drafting the email; please take your time, no urgency.",False,False,True
+Can you check your calendar and see how soon you're free to discuss the next steps?,False,False,True
+Just a gentle nudge to finalize those plans for the upcoming event by the weekend.,False,False,True
+"When you find a spare moment, please send over the revised documents.",False,False,True
+I’m looking forward to your thoughts on the last proposals whenever you’re free.,False,False,True
+"If you could prioritize checking the updated timelines, I’d greatly appreciate it.",False,False,True
+Just wanted to remind you that we need to submit the field reports soon.,False,False,True
+"Whenever you can, please review the feedback we collected last month.",False,False,True
+"If you're able to tackle the budget review this week, that would be wonderful.",False,False,True
+It would be great if we could have the project briefing ready by the next two weeks.,False,False,True
+"When it’s convenient for you, I’d like to discuss the client’s suggestions.",False,False,True
+Please remember to gather the data needed for our report within the next few days.,False,False,True
+Let’s make time to review the marketing strategies together this week.,False,False,True
+"If you get a chance, please look over the notes I sent.",False,False,True
+"No rush, but it would be awesome to get your ideas on our next campaign finalized soon.",False,False,True
+I’d appreciate it if you could send me your notes when you have a moment.,False,False,True
+Please remember to submit your report by the end of the week; it’s important for next week’s meeting.,False,False,True
+I wanted to remind you that our project deadline is approaching. Let’s discuss any outstanding tasks at your convenience.,False,False,True
+It would be great if you could look over the proposal when you have a moment. We’re hoping to get everything finalized by next Friday.,False,False,True
+"When you get a chance, could you check your schedule for our follow-up? I believe it’s set for next month, but I want to confirm.",False,False,True
+"If you have a spare moment, please review the latest updates I sent last week. We're aiming to finalize details soon.",False,False,True
+Do you mind taking a look at my notes from yesterday’s meeting? I’d appreciate your thoughts when you’re free.,False,False,True
+"At your earliest convenience, I would love your feedback on the presentation materials before we send them out.",False,False,True
+I’d like to remind you about the upcoming deadline for the application. Feel free to reach out if you have any concerns.,False,False,True
+"I really need your input on this soon, but there's no immediate rush.",False,True,False
+Could you please take a look at this when you have a moment? I would really appreciate it.,False,True,False
+"I hope all is well! Whenever you get a chance, I could use your thoughts on this matter.",False,True,False
+Just a quick reminder to review that document when you can—thanks a bunch!,False,True,False
+"Whenever you’re free, I’d love to hear your feedback on this proposal.",False,True,False
+"No hurry at all, but your perspective on this would be greatly valued whenever you're able.",False,True,False
+"Whenever you get some downtime, could you check this out for me?",False,True,False
+"I understand you're busy, but I'd appreciate your help with this when you can fit it in.",False,True,False
+"It's not urgent, but I would like your input when you have a spare moment.",False,True,False
+"If you could glance over these notes at your convenience, that would be splendid.",False,True,False
+"There's no rush, but your expertise Would really help clarify this point for me.",False,True,False
+"I’d really appreciate your thoughts on this, but take your time—no pressure at all!",False,True,False
+"When you have a second, I’d love to run this by you if you don’t mind.",False,True,False
+Just a friendly reminder to look over that email when you get a chance.,False,True,False
+"If possible, I’d appreciate it if you could review this document at your earliest convenience.",False,True,False
+"I'd love your feedback on this when your schedule allows, but no rush!",False,True,False
+"I know you're swamped, but it would be great to hear your advice on this soon.",False,True,False
+Please provide your thoughts when you can. It's not a high priority but would help a lot.,False,True,False
+"When you get a moment, I would appreciate your insights on this project.",False,True,False
+"No pressure, but I'd be grateful for your feedback on this matter when you find the time.",False,True,False
+"At your earliest convenience, could you let me know your thoughts on this?",False,True,False
+"When you have a free moment, I'd love to gather your opinions on this.",False,True,False
+"Looking for your thoughts on this, though I know you’re busy—just when you can!",False,True,False
+"It can wait, but your input would mean the world whenever you have a sec.",False,True,False
+"If it's not too much trouble, could you check this out when you have a moment?",False,True,False
+"Would love to get your feedback, but there's no rush!",False,True,False
+Please review this at your convenience; I highly value your opinion.,False,True,False
+"I'd like your perspective when you find a second, but it’s not urgent at all.",False,True,False
+"When you’re available, I’d appreciate if you could review this for me.",False,True,False
+"I hope you can share your thoughts on this eventuality, whenever suits you best.",False,True,False
+"Your insight on this isn't urgent, but it's still important to me when you have time.",False,True,False
+"If you could find the time to check this, that would be wonderful!",False,True,False
+"When you can, let me know your thoughts on this matter; it's important though not urgent.",False,True,False
+"Though there's no rush, I'd love to hear your thoughts on this situation.",False,True,False
+"When you have the chance, it would be helpful to get your feedback!",False,True,False
+"No hurry on this, but I'd really appreciate your thoughts whenever you can provide them.",False,True,False
+Just a nudge to look at that whenever your schedule permits—thank you!,False,True,False
+Take your time with this! I'd love your opinions when you get the chance.,False,True,False
+"Your feedback is important to me whenever you find a moment, but it can wait.",False,True,False
+"If you could take a minute to check this out, I would greatly appreciate it.",False,True,False
+"When you’re able, I'd like your thoughts on this, but no pressure at all!",False,True,False
+"Please don’t feel rushed, but I would love to hear your feedback when you can.",False,True,False
+"I’m looking for your insight—whenever you get a moment, your input would be valued.",False,True,False
+Let’s touch base on this when you get a chance; I appreciate your help in advance!,False,True,False
+"No urgency here, but your thoughts would be very helpful when you find time.",False,True,False
+"I could really use your insight on this; however, there's absolutely no rush!",False,True,False
+"When you find a moment, could you please give me your thoughts? Thank you!",False,True,False
+Your opinion matters! Feel free to share when your schedule allows.,False,True,False
+It would be great if you could review this; no immediate pressure at all!,False,True,False
+"Whenever it’s convenient for you, I’d love to hear your input on this situation.",False,True,False
+Can you send me your thoughts when you have a spare moment? No rush on my end!,False,True,False
+"Just a quick check-in—if you find time to discuss this, I'd be grateful!",False,True,False
+"When you can, your feedback would really help, but there’s no need to hurry.",False,True,False
+I really need you to call me back as soon as you can; it's important to me.,False,True,False
+Please let me know if you received my last message; I'm waiting for your reply.,False,True,False
+I would appreciate your input on this matter. It's crucial for my planning.,False,True,False
+"When you have a moment, could you look over the document I sent? Your feedback is invaluable.",False,True,False
+I hope you're doing well! I’d like to discuss some points with you at your earliest convenience.,False,True,False
+"Just a gentle reminder about our upcoming meeting, would love to have your thoughts.",False,True,False
+It would mean a lot to hear your opinion on this project when you get a chance.,False,True,False
+I wanted to touch base about the task we discussed previously; your insights are vital.,False,True,False
+Let me know your thoughts when you can; I’m eager to finalize our plans.,False,True,False
+Hope things are good with you! I'm looking forward to your feedback on that proposal.,False,True,False
+"Hey, just a quick note—don't forget to send over that report by the end of the day!",False,True,True
+I really need your input on the presentation. Can you take a moment to review it?,False,True,True
+It's important that we align on the marketing strategy before our meeting tomorrow. Let’s chat briefly?,False,True,True
+Could you give me a call when you have a moment? There’s a few things we need to discuss!,False,True,True
+Just a reminder to follow up on that client before they lose interest. Thanks!,False,True,True
+Make sure to double-check the numbers in the latest financial report. It could be crucial!,False,True,True
+Can we discuss the timeline for the project? It’s critical we stay on track!,False,True,True
+I need your feedback on the design mockups ASAP to move forward. Thanks!,False,True,True
+"Just a heads up—our meeting has been moved up, so please prepare accordingly!",False,True,True
+"Hey, I need you to confirm the schedule changes for this week as soon as possible.",False,True,True
+Please remember to review the compliance documents. It’s important for the audit!,False,True,True
+Can you ensure the team gets the updates from yesterday’s meeting? It's really important!,False,True,True
+I’d appreciate it if you could finalize your part of the project this afternoon. Thank you!,False,True,True
+Don’t forget to check in with the supplier today. We need those materials soon!,False,True,True
+Can you please prioritize the recruitment for that position? Time is of the essence!,False,True,True
+I really need those stats you promised by this afternoon to make our case. Thanks!,False,True,True
+Just checking—could you update me on your progress with the client? It's quite urgent!,False,True,True
+"If you could send over the necessary paperwork today, it would really help us out!",False,True,True
+"Hey, can you squeeze in a meeting to clarify the project scope? It’s becoming a bit unclear!",False,True,True
+Make sure to confirm the venue for the event; we want to avoid any last-minute surprises!,False,True,True
+We should really finalize the contracts this week to keep everything on schedule. Let’s talk!,False,True,True
+Please don’t delay in responding to the customer’s inquiry. We need to maintain rapport!,False,True,True
+Let’s touch base about the deliverables before the end of the day. It’s quite important!,False,True,True
+"If you could please follow up with the stakeholders today, it would be much appreciated!",False,True,True
+"A gentle reminder—please submit your expenses by the end of the week, alright?",False,True,True
+Could you please prioritize getting the final edits done this afternoon? Thanks!,False,True,True
+I’d like us to sit down and discuss our progress. It feels a bit behind schedule.,False,True,True
+Please ensure the team is updated about the last-minute changes. It's crucial!,False,True,True
+Can we have a quick call to sort out the logistics before the project kick-off?,False,True,True
+It’s necessary for us to be aligned on our goals. Can we meet soon?,False,True,True
+Just a quick reminder not to forget the deadline for the proposal. Thanks!,False,True,True
+Could you make sure all team members are on the same page regarding their tasks?,False,True,True
+I need some immediate clarity on the budget revisions. Let’s talk as soon as you can!,False,True,True
+"Don’t overlook the upcoming deadlines; they are fast approaching, and we need to be ready!",False,True,True
+It's quite vital we reach out to the partners today—overdue collaborations await!,False,True,True
+Can you double-check the inventory count today? It’s quite important for our next steps!,False,True,True
+Let’s make sure we’re on track for the conference—confirm all appointments soon!,False,True,True
+Quick note: please send me your updates by the end of the day for the board meeting.,False,True,True
+Remember to escalate any urgent issues with the client right away to avoid delays!,False,True,True
+It’s crucial we finalize the agenda ahead of tomorrow’s meeting. Can we sort that out?,False,True,True
+A quick reminder to complete the safety checks—really important for compliance!,False,True,True
+Could you prioritize the social media content calendar update today? Thanks!,False,True,True
+Do you have a moment to discuss the upcoming deadlines? Need to make sure we’re aligned.,False,True,True
+Let’s connect briefly about the budget cuts. It’s important we address it soon!,False,True,True
+Friendly reminder: vote on the proposal by end of the day! It’s important for next steps!,False,True,True
+It’s important that we stick to the timeline. Can we have a quick sync later?,False,True,True
+Don’t forget about finalizing the logistics for next week’s event—very important!,False,True,True
+Please ensure your tasks are wrapped up by the deadline this Friday. Thanks!,False,True,True
+A friendly reminder to focus on the compliance training. It’s critical for our team!,False,True,True
+I’d appreciate your thoughts on the designs before the end of the day. It’s urgent!,False,True,True
+Could we have a short wrap-up meeting after work today? There’s just a few things to finalize.,False,True,True
+Please prioritize reviewing the policy changes. It’s important for our compliance!,False,True,True
+I need your help with this issue right away; it’s important that we talk soon!,False,True,True
+Can you call me as soon as you can? There are some pressing matters we need to discuss.,False,True,True
+Please take a moment to review this latest update – it requires your immediate attention!,False,True,True
+"I know this isn't an emergency, but I’d appreciate it if we could discuss this now.",False,True,True
+"It’s crucial we address this, so let’s make time to go over it very soon!",False,True,True
+I really need your input on this today; it's quite important!,False,True,True
+"Whenever you have a moment, can we touch base about this? It’s somewhat urgent!",False,True,True
+"Don’t mean to rush you, but this topic needs our attention sooner rather than later.",False,True,True
+"I value your advice on this, and I’d like to chat at your earliest convenience.",False,True,True
+"If you could prioritize this, I’d be grateful; it’s something we need to handle quickly.",False,True,True
+Let’s make sure we connect on this soon – your thoughts would be incredibly helpful!,False,True,True
+"Just a reminder, the meeting is scheduled for next week. Please prepare the necessary documents at your earliest convenience.",True,False,False
+We should discuss the project updates soon; a brief chat would suffice to align our thoughts.,True,False,False
+"I wanted to touch base about the upcoming deadlines. There's still plenty of time, but let's ensure we're on track.",True,False,False
+"Let’s make sure to finalize our travel plans by the end of the week, when you have a moment.",True,False,False
+"The report is due soon, but we still have a few days to tidy it up.",True,False,False
+"When you have a chance, please review the proposal I sent last week; feedback is needed before we proceed.",True,False,False
+"Don’t forget, the webinar is on Wednesday. It would be great to have your input before then.",True,False,False
+"Whenever you get a moment, please check in on the client update; it's running smoothly but could use your insights.",True,False,False
+"I’d like to go over the marketing strategy when you're free. There's no rush, but I think having your input would be helpful.",True,False,False
+Let’s ensure we have the budget finalized by the end of the month. It would keep everything running smoothly.,True,False,False
+"Just checking in about the team’s progress on the project. No rush, just wanted to see how things are going.",True,False,False
+I’ll be available to discuss our next steps tomorrow afternoon; it would help to get all thoughts in before the weekend.,True,False,False
+Could we schedule a time this week to revisit our goals? I think revisiting them could be beneficial.,True,False,False
+"There’s an option to extend the deadline for project submissions if needed, but let me know soon if you want to take it.",True,False,False
+"I hope you’re finding some time to allocate to the project. I know things are busy, but we’re still on track.",True,False,False
+"Let’s plan to review the feedback we received. It’s important, but there’s no immediate rush to do so.",True,False,False
+"Please find attached the updated timeline for review when you get a chance. The project is still on target, just refining details.",True,False,False
+If you could look over the draft by the end of the week that would be great; we’re making good progress overall.,True,False,False
+"The team has made significant strides, but let's sit down soon to evaluate if we're aligned with the overall goals.",True,False,False
+"I’d appreciate it if you could glance over the latest figures. I know there's no urgency, but insight would be helpful.",True,False,False
+"I noticed a few items on the agenda for our next meeting that could use some thought; when you have a moment, could we discuss?",True,False,False
+"It might be useful to gather input from everyone before finalizing the plan. No rush, just a thought for consideration.",True,False,False
+Please confirm the schedule for our next meeting when you’re able; it would help with planning.,True,False,False
+"When you’re able to, could you send over the feedback from last week's sessions? That would be appreciated.",True,False,False
+I’d like to follow up on our earlier conversation about potential changes; let's decide the best approach in due time.,True,False,False
+"While the deadline isn’t immediate, coordinating our calendars would make things smoother for the upcoming tasks.",True,False,False
+There’s a slight error in the document we reviewed; could you assist in rectifying it when you have some time?,True,False,False
+"It might be wise to revisit our budget projections this month; no urgency, just a suggestion for clarity.",True,False,False
+"If you could find some time to discuss the recent developments, I would appreciate it. We’re still on a good path.",True,False,False
+"I understand things are hectic right now, but a quick check on the progress would be beneficial later in the week.",True,False,False
+"Just a nudge about the task that’s due soon. I trust you’re on it, but wanted to touch base.",True,False,False
+Next week’s agenda includes a review of the timelines—let’s keep it in mind.,True,False,False
+"Whenever you find a moment, could you review the attached document? I’d value your insights before submission.",True,False,False
+A gentle reminder about the quarterly review scheduled next month. Let’s prepare adequately.,True,False,False
+"If we could align on our strategy in the next week or two, that would set us up nicely for upcoming deadlines.",True,False,False
+I’d like to propose a quick brainstorming session next week; thoughts?,True,False,False
+Just a heads-up that our quarterly goals are due for review. A thoughtful discussion would benefit our planning.,True,False,False
+"When you’re available, I’d love to chat about our progress since our last meeting; feeling good about our direction!",True,False,False
+"Let's connect soon to ensure we’re aligned. The timeline is flexible, just need your perspective.",True,False,False
+"The conference is coming up; let’s make sure we’re prepared, although there’s no immediate pressure.",True,False,False
+I’m looking forward to the upcoming presentation. It might help to rehearse together sometime before then.,True,False,False
+"If we could chat briefly about last week's meeting, I think it would enhance our direction moving forward.",True,False,False
+"Looking ahead, we need to assess where we are with project deliverables. No rush on this, just a thought for the near future.",True,False,False
+I’d be glad to assist with the updates when you have the time; I know it’s not immediate but it would support the process.,True,False,False
+"Just a quick note about our neighborhood event next month; preparations are underway, no pressing issues.",True,False,False
+"If there’s time, I’d like to review the statistics reported from last month; no rush though.",True,False,False
+"When it’s convenient, could you share the latest updates on the presentation agenda? It would help coordination.",True,False,False
+Just checking in to see if you’ve had a chance to look at the financial overview; I understand things are busy.,True,False,False
+"I believe we should keep an eye on our market trends, though it’s not urgent; observational for now.",True,False,False
+Could we set a time soon to align on our research findings? It’s nearing the end of the month but no rush yet.,True,False,False
+"A nudge to confirm our logistics for the upcoming event. It’s a while away, but planning early is always good.",True,False,False
+"Just a heads up, the project deadline is coming up next week; we should start wrapping things up soon.",True,False,False
+The report on the monthly sales trends is due on Friday; can everyone make sure their sections are complete by then?,True,False,False
+Quick note: the presentation for the board is set for next Thursday. We’ll need to finalize the slides by Tuesday at the latest.,True,False,False
+"If you haven't submitted your feedback on the proposal yet, please try to do so by the end of the day tomorrow.",True,False,False
+Friendly reminder that the team meeting has been scheduled for Wednesday; please make sure to come prepared with your updates.,True,False,False
+Just a reminder that the safety drill is happening this week; all staff need to participate to stay compliant.,True,False,False
+Please remember to double-check the inventory counts before our next shipment goes out.,True,False,False
+It’s important that we touch base about the client’s feedback before moving forward with the next steps.,True,False,False
+Don't forget about our lunch meeting this Friday; it’ll be a great opportunity to brainstorm new ideas.,True,False,False
+"Just wanted to remind everyone that our health and wellness seminar is happening next month, so mark your calendars!",True,False,False
+"The deadline for submitting the conference registration is approaching, so please make sure you’ve signed up if you plan to attend.",True,False,False
+I hope this message finds you well. I need your help with a project deadline approaching soon.,True,False,True
+Just a quick note to remind you about our meeting later. It's important to discuss the updates.,True,False,True
+Please make sure to review the revised proposal by tomorrow; your feedback is needed for the client.,True,False,True
+"When you have a moment, could you check the inventory? We're running low on essential supplies.",True,False,True
+I've noticed some discrepancies in our latest report. Let's address them before those meetings next week.,True,False,True
+I'd appreciate it if you could send over that data as soon as you can; it will help me finalize my analysis.,True,False,True
+"There’s been an update to the project timeline, so I’d like your input when you’re available.",True,False,True
+Could you double-check our marketing materials before they get printed? Time is of the essence.,True,False,True
+Just a gentle reminder to submit your forms before the end of this week; it’s crucial for our records.,True,False,True
+"If you could confirm the order status today, it would be greatly appreciated.",True,False,True
+Please don’t forget our deadline for the grant application. We need every detail in place.,True,False,True
+I wanted to follow up on our discussion regarding the budget adjustments. It's something we need to tackle soon.,True,False,True
+"When you get a chance, please review the meeting notes from yesterday. There are some things we should clarify.",True,False,True
+Our product launch is coming up; let’s ensure everything is on track this week.,True,False,True
+I need your thoughts on this strategy document. We should finalize it by the end of the day.,True,False,True
+Just checking in to see if you managed to arrange that follow-up call; it's essential for the project.,True,False,True
+Could you touch base with the finance team about the upcoming audit? They need our input shortly.,True,False,True
+Let’s make sure we’re aligned before the client's presentation tomorrow; I value your insights.,True,False,True
+A quick reminder about the safety drill tomorrow; it’s important for everyone to be prepared.,True,False,True
+Please prioritize the review of the marketing campaign; we want to launch it next week.,True,False,True
+"My apologies for being direct, but I need you to update the project status today. It's crucial.",True,False,True
+Can you make sure to attend the training session next Wednesday? It's key for our team's development.,True,False,True
+Let me know if you can assist with the report by the end of the day. I would really appreciate your input.,True,False,True
+Could you check the schedules for our site visits next week? We need to finalize those.,True,False,True
+This is just a friendly nudge regarding the team retreat planning; we should finalize the details soon.,True,False,True
+I would love for you to look at the presentation slides before they go out. Your input is vital.,True,False,True
+"If you could send that email to the suppliers, it would really help us meet our deadlines.",True,False,True
+A reminder to update the client on our progress; it's crucial they’re kept informed.,True,False,True
+I’m here if you need any assistance with the tasks due this week. Just let me know.,True,False,True
+Please ensure that the drafts are ready for review by Friday; it’s important for us to stick to the timeline.,True,False,True
+Don't forget to submit your requests for the supplies; we're running low and need urgent restocking.,True,False,True
+I’d appreciate your feedback on the design revisions when you have a moment; they're needed soon.,True,False,True
+Let’s connect today about the project; it’s important we stay aligned moving forward.,True,False,True
+"If you could touch base with the team by end of the day, that would help us tremendously.",True,False,True
+Could we discuss the client’s feedback? It’s important for our next steps.,True,False,True
+A brief reminder to check on your tasks due by the end of the week; thank you for staying organized.,True,False,True
+I noticed some pending actions from our last meeting; it would be helpful to clarify them soon.,True,False,True
+Can we prioritize the feedback from the test group? It’s vital for our upcoming decisions.,True,False,True
+Just writing to remind you about the feedback session on our designs this week; I value your opinions.,True,False,True
+Please let me know if there are any issues with the timeline. It’s important we stay on track.,True,False,True
+Quick check-in to see if you could finalize the report for our next meeting. It's important to have it ready.,True,False,True
+I’d ask that you review the proposal tonight if possible. It’s due first thing tomorrow.,True,False,True
+Just a gentle reminder to complete the surveys this week; they’re crucial for our analysis.,True,False,True
+Could you help coordinate the logistics for the event next month? We need to finalize everything soon.,True,False,True
+Let’s touch base on our strategy call next week. It’s essential we have our points ready.,True,False,True
+I wanted to reach out about the upcoming software rollout; your expertise is needed now more than ever.,True,False,True
+Please ensure the payroll is processed correctly; it's vital for our team’s morale this week.,True,False,True
+Please remember the meeting at 2 PM today; it's important for our project timeline.,True,False,True
+I need your feedback on the proposal by the end of the day so we can move forward without delays.,True,False,True
+Kindly review the document I've shared and let me know your thoughts; we need to finalize it soon.,True,False,True
+"The deadline for submitting the application is approaching, so let's touch base if you have any questions.",True,False,True
+Don't forget to send in your reports by tomorrow; it's vital for the quarterly review process.,True,False,True
+We should allocate time this week to discuss the upcoming deadlines; it's crucial for our planning.,True,False,True
+Please make sure to check in with the client today; it's essential for maintaining our project schedule.,True,False,True
+I would appreciate it if you could update me on your progress before Friday; it's pertinent for our next steps.,True,False,True
+Let's ensure the budget review is wrapped up by Wednesday; it's critical for next month's planning.,True,False,True
+It would be great if you could provide an update on the task by EOD; it will help us stay on track.,True,False,True
+Make sure you confirm the appointment for next week; it's quite important for our schedule.,True,False,True
+Don't forget about the two reports that need to be submitted; it's necessary for compliance.,True,False,True
+It’s important to finalize the details of the event before the end of the week; we can't afford any last-minute issues.,True,False,True
+We need to prioritize the development phases so we can meet the timelines; it’s essential for the project.,True,False,True
+Please ensure that all team members are aware of the updated deadlines; it’s important to keep everything aligned.,True,False,True
+Please remember to submit your report by end of day; it’s important for tomorrow’s meeting.,True,True,False
+I just wanted to remind you to send over your edits for the presentation when you get a chance.,True,True,False
+"When you find a moment, could you update me on the project status? It’s quite important.",True,True,False
+"Don’t forget, the deadline for the project proposal is coming up soon. Please prioritize it.",True,True,False
+"I need your insights on the client feedback today, if possible.",True,True,False
+"When you have time, could you check the financial figures for discrepancies?",True,True,False
+"Make sure to review the safety protocols this week, they are critical for our next steps.",True,True,False
+Just a friendly reminder that our quarterly goals are due soon.,True,True,False
+"If you could look into the last sales report, it would be really helpful for our strategy session.",True,True,False
+The meeting agenda needs your input; please provide your thoughts when you can.,True,True,False
+"Let’s touch base about the budget adjustments next week, it’s somewhat pressing.",True,True,False
+Remember to finalize your thoughts on the branding project for our review.,True,True,False
+We really need your final approval on the new marketing materials shortly.,True,True,False
+Please don’t forget to send your feedback on the strategy document; it’s crucial for the team.,True,True,False
+I would appreciate it if you could go over the latest research findings to ensure everything's in order.,True,True,False
+"If you could quickly validate those numbers before our meeting, that would be great.",True,True,False
+Could you make sure to send the updates on the API integration at your earliest convenience?,True,True,False
+I'd appreciate your thoughts on the proposal; the team is awaiting your input.,True,True,False
+"It would be great if you could review the timeline for the project, as it impacts our next phases.",True,True,False
+"When you can, please check in on the status of the vendor contracts for us.",True,True,False
+Just a reminder that the budget reports are due; please finish yours soon.,True,True,False
+It would be helpful for the team to receive your strategies on handling the customer complaints.,True,True,False
+Please share any thoughts you have on the partnership review by the end of this week.,True,True,False
+Could you provide the finalized timelines for the new initiatives? That would help us tremendously.,True,True,False
+"Sometime soon, we’ll need to discuss the implications of the new regulations; please prepare.",True,True,False
+I’d like to have your insights on the user experience study when you find a moment.,True,True,False
+Your input on the compliance checklist is needed for the next meeting; thank you in advance.,True,True,False
+"When you are able, could you send the finalized documents to the legal team?",True,True,False
+Please keep in mind the social media campaign deadlines—let’s touch base on that soon.,True,True,False
+A gentle reminder to finalize your portion of the research; it’s an important milestone for us.,True,True,False
+"I’d really appreciate your feedback on the marketing strategy, if you could get to it soon.",True,True,False
+We should have a quick chat about the major tasks for the upcoming week; please let me know.,True,True,False
+Don’t forget to provide your notes on the previous meeting agenda for review.,True,True,False
+"When you're available, please share your assessment of the competitive analysis document.",True,True,False
+An update from you regarding the project timelines would be greatly appreciated.,True,True,False
+"When feasible, could you confirm your availability for the next conference call?",True,True,False
+A timely review of this document would help us maintain our progress.,True,True,False
+"If you could prioritize the review of the procurement process, I'd appreciate it greatly.",True,True,False
+Let’s not forget to double-check our action items before the end of the month.,True,True,False
+I'd love to get your takes on the latest user feedback reports soon.,True,True,False
+"If you could send over your chapter by the end of the week, that would help immensely.",True,True,False
+Please make sure to check in with the design team about the new product visuals.,True,True,False
+A quick review of the client proposal would help keep things moving along.,True,True,False
+Your thoughts on the new software are quite important; please share them when you can.,True,True,False
+I’d appreciate your feedback on the latest presentations when you have a moment.,True,True,False
+Please confirm you’ve received the initial drafts for the newsletters; we need a go-ahead soon.,True,True,False
+It’s essential to finalize our next steps for the community project; please review.,True,True,False
+"If you could provide a brief update about the hardware specs, that would be great.",True,True,False
+We should plan to discuss the upcoming challenges; please prepare your notes.,True,True,False
+"When you have a chance, a revised timeline would be very much appreciated.",True,True,False
+We are counting on your final review of the budget adjustments this week.,True,True,False
+Let's ensure we're aligned on the marketing timeline by the end of the week.,True,True,False
+It would be wonderful if you could finalize your recommendations for the team.,True,True,False
+"When you’re ready, please don't forget to send over the final version of the document.",True,True,False
+"We need to address the water leak in the basement immediately, but let's take a moment to review our options calmly before we act.",True,True,False
+"The system upgrade is vital for our operations, but it's essential we don't rush the decision—do we have time to discuss this at length?",True,True,False
+"A key client has raised concerns that could impact our contract renewal, so while it's not immediately pressing, we should consider a strategy to address it soon.",True,True,False
+"There's a significant delay in shipping, which could hurt sales, but I believe we can strategize to mitigate the impact without panicking.",True,True,False
+"I just found out about the issue with the delivery schedule—it's serious, but we can afford a thoughtful approach rather than an emergency response.",True,True,False
+"The compliance regulations have changed, and while it's important, there's no need for a hasty team meeting; we can review the documents at our next session.",True,True,False
+"It appears the presentation didn't go as planned, but rather than getting flustered, let's brainstorm solutions while keeping a steady hand on communication.",True,True,False
+"The latest sales report indicates a downward trend; we should be concerned, yet it's not a crisis—let's evaluate our strategies calmly.",True,True,False
+We need immediate assistance; the situation is critical!,True,True,True
+Please respond ASAP—this cannot wait any longer!,True,True,True
+The deadline is in just a few hours; act now!,True,True,True
+There’s been an emergency; we need all hands on deck now!,True,True,True
+Your quick response is necessary; it's urgent!,True,True,True
+We’ve encountered a serious problem that requires your attention right away!,True,True,True
+Time is of the essence; we must take action immediately!,True,True,True
+Can you call me back immediately? This is very urgent!,True,True,True
+This is not just a drill; lives are at stake!,True,True,True
+I cannot stress enough how urgent this issue is—please prioritize it!,True,True,True
+Respond to this message at once; we are in a critical situation!,True,True,True
+The project is in jeopardy without your immediate input!,True,True,True
+This is an emergency! Please don’t delay your response!,True,True,True
+We have to decide now before things get out of hand!,True,True,True
+Drop everything—this is a top-priority situation!,True,True,True
+The crisis is escalating; we need to act before it’s too late!,True,True,True
+We need your support urgently; things are not going well!,True,True,True
+I can't emphasize how serious this is; please take it seriously!,True,True,True
+This matter requires your immediate attention; it’s urgent!,True,True,True
+Your help is needed right away to avert disaster!,True,True,True
+We’re facing a real emergency that requires swift action!,True,True,True
+This is extremely critical—please read and act immediately!,True,True,True
+Things are getting worse; I need you to step in right now!,True,True,True
+We have just a few minutes before we lose everything; act now!,True,True,True
+Our team is in trouble and we need your expertise urgently!,True,True,True
+Please take this as an urgent request—your guidance is essential!,True,True,True
+The situation has deteriorated; urgent action is required!,True,True,True
+We are under a tight deadline and need your feedback now!,True,True,True
+This message is urgent; I cannot stress its importance enough!,True,True,True
+We’re in a tight spot; your immediate response is vital!,True,True,True
+Please acknowledge this message immediately; we could use your help!,True,True,True
+I can’t wait any longer; we’re losing time fast!,True,True,True
+Please help—this is a time-sensitive and critical issue!,True,True,True
+"Our resources are dwindling, and we need immediate support!",True,True,True
+The company’s future relies on your urgent intervention!,True,True,True
+This urgency affects everyone—please respond ASAP!,True,True,True
+Lives depend on your quick decisions—do not delay!,True,True,True
+Fixing this issue cannot wait; I need your expertise right now!,True,True,True
+We urgently require your analysis; this is a serious situation!,True,True,True
+We’re on a ticking clock—let’s tackle this swiftly!,True,True,True
+Your immediate guidance is crucial; we are running out of time!,True,True,True
+We are in a critical moment—please respond as soon as you can!,True,True,True
+We must prioritize this concern immediately; it’s urgent!,True,True,True
+The consequences are serious if we don’t act now; please help!,True,True,True
+This just came to our attention—urgent action is required!,True,True,True
+Immediate input needed; the time is critical!,True,True,True
+We’ve encountered an unexpected hurdle—swift action is necessary!,True,True,True
+Please take this message seriously; it demands urgent attention!,True,True,True
+The clock is ticking; your input is urgently needed!,True,True,True
+This issue poses a serious risk; we cannot afford to wait!,True,True,True
+We have an emergency that requires immediate strategy adjustments!,True,True,True
+It’s vital that we resolve this quickly; please make it a priority!,True,True,True
+This email expresses an urgent need for your assistance!,True,True,True
+We might be out of options if we don’t act right away!,True,True,True
+Manage this as an urgent priority; we need a solution fast!,True,True,True
+Your quick action can save the situation; please respond now!,True,True,True
+The urgency behind this message cannot be overstated; please act!,True,True,True
+There’s an immediate crisis that requires your proactive measures!,True,True,True
+Conditions are worsening; we can’t afford to hesitate!,True,True,True
+Your collaboration is critical to resolving this pressing issue!,True,True,True
+We need to prioritize this matter; time is running out!,True,True,True
+Please take a moment to consider how urgent this is—thank you!,True,True,True

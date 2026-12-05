@@ -1,0 +1,3002 @@
+[
+  {
+    "sentence": "Just a gentle reminder about our meeting next week.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I hope you're having a great day! I wanted to share some thoughts on our last discussion.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have a moment, could you take a look at the draft I sent over?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just checking in to see if you had any feedback on the report we submitted.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If it's convenient for you, I would love to chat about the project's progress.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "No rush, but let me know when you're available to discuss the next steps.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I wanted to share this article with you; it connects nicely to our topic.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Feel free to reach out whenever you want to go over the presentation.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’m looking forward to our coffee catch-up next Friday!",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "It's a joy to collaborate with you on this project; let's set up a time to brainstorm.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever you get a chance, I'd love your thoughts on the new design.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Please drop me a line whenever you’re free to continue our discussion.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Let's make sure we touch base about the upcoming deadlines but no pressure!",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I found some resources that might be useful for our next project; happy to share when you’re free.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I just wanted to see how you're doing with the project; I'm here if you need anything.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever you are ready, we can touch base about the next steps in the project.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I admire the work you've done so far on this; great job!",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Drop me a message when you have time; I'd like to collaborate on the presentation.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "The team has made great progress; looking forward to hearing your thoughts!",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I was just thinking about our last conversation and wanted to see how you felt about it.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "There's no hurry on this, but I'd love to hear your opinion on the presentation.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I discovered a few more insights for the project; when you have a breather, I can share them.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "It's been a pleasure working with you; let’s plan another catch-up soon.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I appreciate your efforts on this; let’s chat when it’s convenient for you.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I came across an interesting case study related to our work; I can share it anytime.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have a moment, consider giving some thoughts on my last email.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I hope all is well with you; let’s regroup when you have time next week.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a friendly nudge about our earlier exchange; looking forward to your reply.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever you can, I’d love to discuss the upcoming milestones together.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "There's a chance to improve our workflow; I can elaborate when you're ready.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I hope this email finds you well; I’d love to hear your thoughts.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Take your time with the project; I'm here if you have any questions.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "No need to rush, I just wanted to touch base regarding our plans ahead.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I really appreciate your perspective on this matter; feel free to share when you can.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Looking forward to our next meeting; let me know if you need anything before then.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I think we’re on a good path; let’s reconvene when you have a moment to chat.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I found an interesting topic for our next discussion; feel free to reach out when ready.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "No rush, just wanted to check how things are progressing on your end.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I value your input; can we plan a more in-depth chat next week?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever you're ready, I’d love to get your thoughts on the proposals.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "It's great working together; let's keep the momentum going without pressure.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "No worries on the timeline; I’m just here to support you with whatever you need.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I appreciate your hard work on this project; let’s celebrate our progress soon.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If you need assistance, don’t hesitate to reach out; I’m here to help.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Take your time reviewing the materials; I’m available for questions anytime.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Looking forward to hearing your thoughts when you have a spare moment.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "We’re in good shape with this project; no rush on feedback!",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I truly value your insights; let’s connect as soon as you have a free moment.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When you get a chance, I'd love to hear your perspective on the situation.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a quick reminder that our meeting is scheduled for next Tuesday.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When you get a chance, could you review the draft I sent last week?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I wanted to let you know that the project deadline is coming up, but I believe we’re on track.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I came across an interesting article and thought you might find it helpful.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Feel free to reach out whenever you have time to discuss next steps.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "The team has made some good progress on the presentation for next month’s conference.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If you have a moment, could you provide feedback on my latest report?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’ve attached the notes from our last meeting for you to look over at your convenience.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Hope you’re having a great day! Let me know if you need anything.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I just wanted to check in about the status of the budget proposal for the Q2.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "No rush, but I’d appreciate your thoughts on the updates I made to the website.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a friendly note to see if you had thoughts on the new marketing strategy.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Remember to take your time with the research; there’s no immediate deadline.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have a spare moment, we could brainstorm ideas for the upcoming campaign.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Could you please review the report before our meeting next week?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I wanted to remind you about the upcoming deadline for the project submission.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Don't forget to send out the invitations for the event by the end of this month.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "It would be great if we could finalize the details of our discussion by Friday.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please check the attached files when you get a chance this week.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a friendly reminder to update the team on your progress.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Let me know when you're free to discuss the new strategy, no rush.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you confirm your attendance at the workshop next Thursday?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please remind everyone to bring their own materials for the seminar.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you have a moment, please send me the latest data for our analysis.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Quick note: the team needs your feedback on the draft by next Wednesday.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "No hurry, but I'd appreciate your thoughts on the latest proposal when convenient.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you please provide your input on the presentation by the end of this week?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I'd love to touch base about the new project at your earliest convenience.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Feel free to look over the attached document; it’s not pressing, just let me know when.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just wanted to give you a heads up about the upcoming team outing, mark your calendars!",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could prioritize checking the emails this week that would be helpful.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "When you have a chance, could you finalize those details we discussed?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please don’t forget to submit your expense reports within the next few days.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "It would be helpful to get your approval on the budget proposal before our next meeting.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s make sure to catch up sometime soon about our goals for the next quarter.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If possible, could you give feedback on the recent changes to the project outline?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "This is just a gentle nudge to remind you about the report due next month.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "At your convenience, can you take a look at the schedule and get back to me?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just wanted to check in and see if you've had time to think about my last email.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Whenever you get a moment, I'd love to go over the agenda for the next call.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could draft a response for the client this week, that would be fantastic.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "No rush, but I’d appreciate your thoughts on the new design when you can.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Looking forward to your insights on the new marketing plan this week.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could confirm the location for our meeting by tomorrow, it would help our planning.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "When you are able, please take a look at the proposal for our next phase.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I just wanted to touch base regarding our plans for next month, let me know what works.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you please remind the team about the training session scheduled for Tuesday?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you have any spare time, I’d appreciate your advice on a couple of matters.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "A reminder to check your schedule and let me know when you’re available for a chat.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Whenever you're ready, I would love to hear your thoughts on the manuscript.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please keep in mind the submission deadline is fast approaching, so do check in!",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you take a moment this week to assess the client feedback we received?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "It's important to review our quarterly goals; let’s set a time at your earliest chance.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I appreciate your help with drafting the email; please take your time, no urgency.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you check your calendar and see how soon you're free to discuss the next steps?",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a gentle nudge to finalize those plans for the upcoming event by the weekend.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "When you find a spare moment, please send over the revised documents.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I’m looking forward to your thoughts on the last proposals whenever you’re free.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could prioritize checking the updated timelines, I’d greatly appreciate it.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just wanted to remind you that we need to submit the field reports soon.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Whenever you can, please review the feedback we collected last month.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you're able to tackle the budget review this week, that would be wonderful.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "It would be great if we could have the project briefing ready by the next two weeks.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "When it’s convenient for you, I’d like to discuss the client’s suggestions.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please remember to gather the data needed for our report within the next few days.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s make time to review the marketing strategies together this week.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you get a chance, please look over the notes I sent.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "No rush, but it would be awesome to get your ideas on our next campaign finalized soon.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I’d appreciate it if you could send me your notes when you have a moment.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please remember to submit your report by the end of the week; it’s important for next week’s meeting.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I wanted to remind you that our project deadline is approaching. Let’s discuss any outstanding tasks at your convenience.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "It would be great if you could look over the proposal when you have a moment. We’re hoping to get everything finalized by next Friday.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "When you get a chance, could you check your schedule for our follow-up? I believe it’s set for next month, but I want to confirm.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you have a spare moment, please review the latest updates I sent last week. We're aiming to finalize details soon.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Do you mind taking a look at my notes from yesterday’s meeting? I’d appreciate your thoughts when you’re free.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "At your earliest convenience, I would love your feedback on the presentation materials before we send them out.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I’d like to remind you about the upcoming deadline for the application. Feel free to reach out if you have any concerns.",
+    "urgent-content": false,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I really need your input on this soon, but there's no immediate rush.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Could you please take a look at this when you have a moment? I would really appreciate it.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I hope all is well! Whenever you get a chance, I could use your thoughts on this matter.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a quick reminder to review that document when you can—thanks a bunch!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever you’re free, I’d love to hear your feedback on this proposal.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "No hurry at all, but your perspective on this would be greatly valued whenever you're able.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever you get some downtime, could you check this out for me?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I understand you're busy, but I'd appreciate your help with this when you can fit it in.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It's not urgent, but I would like your input when you have a spare moment.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could glance over these notes at your convenience, that would be splendid.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "There's no rush, but your expertise Would really help clarify this point for me.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d really appreciate your thoughts on this, but take your time—no pressure at all!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have a second, I’d love to run this by you if you don’t mind.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a friendly reminder to look over that email when you get a chance.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If possible, I’d appreciate it if you could review this document at your earliest convenience.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I'd love your feedback on this when your schedule allows, but no rush!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I know you're swamped, but it would be great to hear your advice on this soon.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please provide your thoughts when you can. It's not a high priority but would help a lot.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you get a moment, I would appreciate your insights on this project.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "No pressure, but I'd be grateful for your feedback on this matter when you find the time.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "At your earliest convenience, could you let me know your thoughts on this?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have a free moment, I'd love to gather your opinions on this.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Looking for your thoughts on this, though I know you’re busy—just when you can!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It can wait, but your input would mean the world whenever you have a sec.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If it's not too much trouble, could you check this out when you have a moment?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Would love to get your feedback, but there's no rush!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please review this at your convenience; I highly value your opinion.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I'd like your perspective when you find a second, but it’s not urgent at all.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you’re available, I’d appreciate if you could review this for me.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I hope you can share your thoughts on this eventuality, whenever suits you best.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Your insight on this isn't urgent, but it's still important to me when you have time.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could find the time to check this, that would be wonderful!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you can, let me know your thoughts on this matter; it's important though not urgent.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Though there's no rush, I'd love to hear your thoughts on this situation.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have the chance, it would be helpful to get your feedback!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "No hurry on this, but I'd really appreciate your thoughts whenever you can provide them.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a nudge to look at that whenever your schedule permits—thank you!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Take your time with this! I'd love your opinions when you get the chance.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Your feedback is important to me whenever you find a moment, but it can wait.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could take a minute to check this out, I would greatly appreciate it.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you’re able, I'd like your thoughts on this, but no pressure at all!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please don’t feel rushed, but I would love to hear your feedback when you can.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I’m looking for your insight—whenever you get a moment, your input would be valued.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Let’s touch base on this when you get a chance; I appreciate your help in advance!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "No urgency here, but your thoughts would be very helpful when you find time.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I could really use your insight on this; however, there's absolutely no rush!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you find a moment, could you please give me your thoughts? Thank you!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Your opinion matters! Feel free to share when your schedule allows.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It would be great if you could review this; no immediate pressure at all!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever it’s convenient for you, I’d love to hear your input on this situation.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Can you send me your thoughts when you have a spare moment? No rush on my end!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a quick check-in—if you find time to discuss this, I'd be grateful!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you can, your feedback would really help, but there’s no need to hurry.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I really need you to call me back as soon as you can; it's important to me.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please let me know if you received my last message; I'm waiting for your reply.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I would appreciate your input on this matter. It's crucial for my planning.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have a moment, could you look over the document I sent? Your feedback is invaluable.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I hope you're doing well! I’d like to discuss some points with you at your earliest convenience.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a gentle reminder about our upcoming meeting, would love to have your thoughts.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It would mean a lot to hear your opinion on this project when you get a chance.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I wanted to touch base about the task we discussed previously; your insights are vital.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Let me know your thoughts when you can; I’m eager to finalize our plans.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Hope things are good with you! I'm looking forward to your feedback on that proposal.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Hey, just a quick note—don't forget to send over that report by the end of the day!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I really need your input on the presentation. Can you take a moment to review it?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "It's important that we align on the marketing strategy before our meeting tomorrow. Let’s chat briefly?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you give me a call when you have a moment? There’s a few things we need to discuss!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a reminder to follow up on that client before they lose interest. Thanks!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Make sure to double-check the numbers in the latest financial report. It could be crucial!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Can we discuss the timeline for the project? It’s critical we stay on track!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I need your feedback on the design mockups ASAP to move forward. Thanks!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a heads up—our meeting has been moved up, so please prepare accordingly!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Hey, I need you to confirm the schedule changes for this week as soon as possible.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please remember to review the compliance documents. It’s important for the audit!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you ensure the team gets the updates from yesterday’s meeting? It's really important!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I’d appreciate it if you could finalize your part of the project this afternoon. Thank you!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Don’t forget to check in with the supplier today. We need those materials soon!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you please prioritize the recruitment for that position? Time is of the essence!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I really need those stats you promised by this afternoon to make our case. Thanks!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Just checking—could you update me on your progress with the client? It's quite urgent!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could send over the necessary paperwork today, it would really help us out!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Hey, can you squeeze in a meeting to clarify the project scope? It’s becoming a bit unclear!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Make sure to confirm the venue for the event; we want to avoid any last-minute surprises!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We should really finalize the contracts this week to keep everything on schedule. Let’s talk!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please don’t delay in responding to the customer’s inquiry. We need to maintain rapport!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s touch base about the deliverables before the end of the day. It’s quite important!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could please follow up with the stakeholders today, it would be much appreciated!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "A gentle reminder—please submit your expenses by the end of the week, alright?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you please prioritize getting the final edits done this afternoon? Thanks!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I’d like us to sit down and discuss our progress. It feels a bit behind schedule.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please ensure the team is updated about the last-minute changes. It's crucial!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Can we have a quick call to sort out the logistics before the project kick-off?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "It’s necessary for us to be aligned on our goals. Can we meet soon?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a quick reminder not to forget the deadline for the proposal. Thanks!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you make sure all team members are on the same page regarding their tasks?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I need some immediate clarity on the budget revisions. Let’s talk as soon as you can!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Don’t overlook the upcoming deadlines; they are fast approaching, and we need to be ready!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "It's quite vital we reach out to the partners today—overdue collaborations await!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you double-check the inventory count today? It’s quite important for our next steps!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s make sure we’re on track for the conference—confirm all appointments soon!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Quick note: please send me your updates by the end of the day for the board meeting.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Remember to escalate any urgent issues with the client right away to avoid delays!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "It’s crucial we finalize the agenda ahead of tomorrow’s meeting. Can we sort that out?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "A quick reminder to complete the safety checks—really important for compliance!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you prioritize the social media content calendar update today? Thanks!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Do you have a moment to discuss the upcoming deadlines? Need to make sure we’re aligned.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s connect briefly about the budget cuts. It’s important we address it soon!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Friendly reminder: vote on the proposal by end of the day! It’s important for next steps!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "It’s important that we stick to the timeline. Can we have a quick sync later?",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Don’t forget about finalizing the logistics for next week’s event—very important!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please ensure your tasks are wrapped up by the deadline this Friday. Thanks!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "A friendly reminder to focus on the compliance training. It’s critical for our team!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I’d appreciate your thoughts on the designs before the end of the day. It’s urgent!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Could we have a short wrap-up meeting after work today? There’s just a few things to finalize.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please prioritize reviewing the policy changes. It’s important for our compliance!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I need your help with this issue right away; it’s important that we talk soon!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you call me as soon as you can? There are some pressing matters we need to discuss.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please take a moment to review this latest update – it requires your immediate attention!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I know this isn't an emergency, but I’d appreciate it if we could discuss this now.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "It’s crucial we address this, so let’s make time to go over it very soon!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I really need your input on this today; it's quite important!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Whenever you have a moment, can we touch base about this? It’s somewhat urgent!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Don’t mean to rush you, but this topic needs our attention sooner rather than later.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I value your advice on this, and I’d like to chat at your earliest convenience.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could prioritize this, I’d be grateful; it’s something we need to handle quickly.",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s make sure we connect on this soon – your thoughts would be incredibly helpful!",
+    "urgent-content": false,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a reminder, the meeting is scheduled for next week. Please prepare the necessary documents at your earliest convenience.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "We should discuss the project updates soon; a brief chat would suffice to align our thoughts.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I wanted to touch base about the upcoming deadlines. There's still plenty of time, but let's ensure we're on track.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Let’s make sure to finalize our travel plans by the end of the week, when you have a moment.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "The report is due soon, but we still have a few days to tidy it up.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have a chance, please review the proposal I sent last week; feedback is needed before we proceed.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Don’t forget, the webinar is on Wednesday. It would be great to have your input before then.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever you get a moment, please check in on the client update; it's running smoothly but could use your insights.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d like to go over the marketing strategy when you're free. There's no rush, but I think having your input would be helpful.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Let’s ensure we have the budget finalized by the end of the month. It would keep everything running smoothly.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just checking in about the team’s progress on the project. No rush, just wanted to see how things are going.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’ll be available to discuss our next steps tomorrow afternoon; it would help to get all thoughts in before the weekend.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Could we schedule a time this week to revisit our goals? I think revisiting them could be beneficial.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "There’s an option to extend the deadline for project submissions if needed, but let me know soon if you want to take it.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I hope you’re finding some time to allocate to the project. I know things are busy, but we’re still on track.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Let’s plan to review the feedback we received. It’s important, but there’s no immediate rush to do so.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Please find attached the updated timeline for review when you get a chance. The project is still on target, just refining details.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could look over the draft by the end of the week that would be great; we’re making good progress overall.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "The team has made significant strides, but let's sit down soon to evaluate if we're aligned with the overall goals.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d appreciate it if you could glance over the latest figures. I know there's no urgency, but insight would be helpful.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I noticed a few items on the agenda for our next meeting that could use some thought; when you have a moment, could we discuss?",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "It might be useful to gather input from everyone before finalizing the plan. No rush, just a thought for consideration.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Please confirm the schedule for our next meeting when you’re able; it would help with planning.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When you’re able to, could you send over the feedback from last week's sessions? That would be appreciated.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d like to follow up on our earlier conversation about potential changes; let's decide the best approach in due time.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "While the deadline isn’t immediate, coordinating our calendars would make things smoother for the upcoming tasks.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "There’s a slight error in the document we reviewed; could you assist in rectifying it when you have some time?",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "It might be wise to revisit our budget projections this month; no urgency, just a suggestion for clarity.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could find some time to discuss the recent developments, I would appreciate it. We’re still on a good path.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I understand things are hectic right now, but a quick check on the progress would be beneficial later in the week.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a nudge about the task that’s due soon. I trust you’re on it, but wanted to touch base.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Next week’s agenda includes a review of the timelines—let’s keep it in mind.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Whenever you find a moment, could you review the attached document? I’d value your insights before submission.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "A gentle reminder about the quarterly review scheduled next month. Let’s prepare adequately.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If we could align on our strategy in the next week or two, that would set us up nicely for upcoming deadlines.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d like to propose a quick brainstorming session next week; thoughts?",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a heads-up that our quarterly goals are due for review. A thoughtful discussion would benefit our planning.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When you’re available, I’d love to chat about our progress since our last meeting; feeling good about our direction!",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Let's connect soon to ensure we’re aligned. The timeline is flexible, just need your perspective.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "The conference is coming up; let’s make sure we’re prepared, although there’s no immediate pressure.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’m looking forward to the upcoming presentation. It might help to rehearse together sometime before then.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If we could chat briefly about last week's meeting, I think it would enhance our direction moving forward.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Looking ahead, we need to assess where we are with project deliverables. No rush on this, just a thought for the near future.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d be glad to assist with the updates when you have the time; I know it’s not immediate but it would support the process.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a quick note about our neighborhood event next month; preparations are underway, no pressing issues.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If there’s time, I’d like to review the statistics reported from last month; no rush though.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "When it’s convenient, could you share the latest updates on the presentation agenda? It would help coordination.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just checking in to see if you’ve had a chance to look at the financial overview; I understand things are busy.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I believe we should keep an eye on our market trends, though it’s not urgent; observational for now.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Could we set a time soon to align on our research findings? It’s nearing the end of the month but no rush yet.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "A nudge to confirm our logistics for the upcoming event. It’s a while away, but planning early is always good.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a heads up, the project deadline is coming up next week; we should start wrapping things up soon.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "The report on the monthly sales trends is due on Friday; can everyone make sure their sections are complete by then?",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Quick note: the presentation for the board is set for next Thursday. We’ll need to finalize the slides by Tuesday at the latest.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "If you haven't submitted your feedback on the proposal yet, please try to do so by the end of the day tomorrow.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Friendly reminder that the team meeting has been scheduled for Wednesday; please make sure to come prepared with your updates.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a reminder that the safety drill is happening this week; all staff need to participate to stay compliant.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Please remember to double-check the inventory counts before our next shipment goes out.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "It’s important that we touch base about the client’s feedback before moving forward with the next steps.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Don't forget about our lunch meeting this Friday; it’ll be a great opportunity to brainstorm new ideas.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "Just wanted to remind everyone that our health and wellness seminar is happening next month, so mark your calendars!",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "The deadline for submitting the conference registration is approaching, so please make sure you’ve signed up if you plan to attend.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": false
+  },
+  {
+    "sentence": "I hope this message finds you well. I need your help with a project deadline approaching soon.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a quick note to remind you about our meeting later. It's important to discuss the updates.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please make sure to review the revised proposal by tomorrow; your feedback is needed for the client.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "When you have a moment, could you check the inventory? We're running low on essential supplies.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I've noticed some discrepancies in our latest report. Let's address them before those meetings next week.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I'd appreciate it if you could send over that data as soon as you can; it will help me finalize my analysis.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "There’s been an update to the project timeline, so I’d like your input when you’re available.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you double-check our marketing materials before they get printed? Time is of the essence.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a gentle reminder to submit your forms before the end of this week; it’s crucial for our records.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could confirm the order status today, it would be greatly appreciated.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please don’t forget our deadline for the grant application. We need every detail in place.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I wanted to follow up on our discussion regarding the budget adjustments. It's something we need to tackle soon.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "When you get a chance, please review the meeting notes from yesterday. There are some things we should clarify.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Our product launch is coming up; let’s ensure everything is on track this week.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I need your thoughts on this strategy document. We should finalize it by the end of the day.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just checking in to see if you managed to arrange that follow-up call; it's essential for the project.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you touch base with the finance team about the upcoming audit? They need our input shortly.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s make sure we’re aligned before the client's presentation tomorrow; I value your insights.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "A quick reminder about the safety drill tomorrow; it’s important for everyone to be prepared.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please prioritize the review of the marketing campaign; we want to launch it next week.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "My apologies for being direct, but I need you to update the project status today. It's crucial.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you make sure to attend the training session next Wednesday? It's key for our team's development.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Let me know if you can assist with the report by the end of the day. I would really appreciate your input.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you check the schedules for our site visits next week? We need to finalize those.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "This is just a friendly nudge regarding the team retreat planning; we should finalize the details soon.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I would love for you to look at the presentation slides before they go out. Your input is vital.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could send that email to the suppliers, it would really help us meet our deadlines.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "A reminder to update the client on our progress; it's crucial they’re kept informed.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I’m here if you need any assistance with the tasks due this week. Just let me know.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please ensure that the drafts are ready for review by Friday; it’s important for us to stick to the timeline.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Don't forget to submit your requests for the supplies; we're running low and need urgent restocking.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I’d appreciate your feedback on the design revisions when you have a moment; they're needed soon.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s connect today about the project; it’s important we stay aligned moving forward.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "If you could touch base with the team by end of the day, that would help us tremendously.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Could we discuss the client’s feedback? It’s important for our next steps.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "A brief reminder to check on your tasks due by the end of the week; thank you for staying organized.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I noticed some pending actions from our last meeting; it would be helpful to clarify them soon.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Can we prioritize the feedback from the test group? It’s vital for our upcoming decisions.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just writing to remind you about the feedback session on our designs this week; I value your opinions.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please let me know if there are any issues with the timeline. It’s important we stay on track.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Quick check-in to see if you could finalize the report for our next meeting. It's important to have it ready.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I’d ask that you review the proposal tonight if possible. It’s due first thing tomorrow.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Just a gentle reminder to complete the surveys this week; they’re crucial for our analysis.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Could you help coordinate the logistics for the event next month? We need to finalize everything soon.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Let’s touch base on our strategy call next week. It’s essential we have our points ready.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I wanted to reach out about the upcoming software rollout; your expertise is needed now more than ever.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please ensure the payroll is processed correctly; it's vital for our team’s morale this week.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please remember the meeting at 2 PM today; it's important for our project timeline.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I need your feedback on the proposal by the end of the day so we can move forward without delays.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Kindly review the document I've shared and let me know your thoughts; we need to finalize it soon.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "The deadline for submitting the application is approaching, so let's touch base if you have any questions.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Don't forget to send in your reports by tomorrow; it's vital for the quarterly review process.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "We should allocate time this week to discuss the upcoming deadlines; it's crucial for our planning.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please make sure to check in with the client today; it's essential for maintaining our project schedule.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "I would appreciate it if you could update me on your progress before Friday; it's pertinent for our next steps.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Let's ensure the budget review is wrapped up by Wednesday; it's critical for next month's planning.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "It would be great if you could provide an update on the task by EOD; it will help us stay on track.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Make sure you confirm the appointment for next week; it's quite important for our schedule.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Don't forget about the two reports that need to be submitted; it's necessary for compliance.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "It’s important to finalize the details of the event before the end of the week; we can't afford any last-minute issues.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "We need to prioritize the development phases so we can meet the timelines; it’s essential for the project.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please ensure that all team members are aware of the updated deadlines; it’s important to keep everything aligned.",
+    "urgent-content": true,
+    "urgent-tone": false,
+    "urgent": true
+  },
+  {
+    "sentence": "Please remember to submit your report by end of day; it’s important for tomorrow’s meeting.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I just wanted to remind you to send over your edits for the presentation when you get a chance.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you find a moment, could you update me on the project status? It’s quite important.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Don’t forget, the deadline for the project proposal is coming up soon. Please prioritize it.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I need your insights on the client feedback today, if possible.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have time, could you check the financial figures for discrepancies?",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Make sure to review the safety protocols this week, they are critical for our next steps.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a friendly reminder that our quarterly goals are due soon.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could look into the last sales report, it would be really helpful for our strategy session.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "The meeting agenda needs your input; please provide your thoughts when you can.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Let’s touch base about the budget adjustments next week, it’s somewhat pressing.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Remember to finalize your thoughts on the branding project for our review.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "We really need your final approval on the new marketing materials shortly.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please don’t forget to send your feedback on the strategy document; it’s crucial for the team.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I would appreciate it if you could go over the latest research findings to ensure everything's in order.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could quickly validate those numbers before our meeting, that would be great.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Could you make sure to send the updates on the API integration at your earliest convenience?",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I'd appreciate your thoughts on the proposal; the team is awaiting your input.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It would be great if you could review the timeline for the project, as it impacts our next phases.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you can, please check in on the status of the vendor contracts for us.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Just a reminder that the budget reports are due; please finish yours soon.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It would be helpful for the team to receive your strategies on handling the customer complaints.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please share any thoughts you have on the partnership review by the end of this week.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Could you provide the finalized timelines for the new initiatives? That would help us tremendously.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Sometime soon, we’ll need to discuss the implications of the new regulations; please prepare.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d like to have your insights on the user experience study when you find a moment.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Your input on the compliance checklist is needed for the next meeting; thank you in advance.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you are able, could you send the finalized documents to the legal team?",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please keep in mind the social media campaign deadlines—let’s touch base on that soon.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "A gentle reminder to finalize your portion of the research; it’s an important milestone for us.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d really appreciate your feedback on the marketing strategy, if you could get to it soon.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "We should have a quick chat about the major tasks for the upcoming week; please let me know.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Don’t forget to provide your notes on the previous meeting agenda for review.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you're available, please share your assessment of the competitive analysis document.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "An update from you regarding the project timelines would be greatly appreciated.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When feasible, could you confirm your availability for the next conference call?",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "A timely review of this document would help us maintain our progress.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could prioritize the review of the procurement process, I'd appreciate it greatly.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Let’s not forget to double-check our action items before the end of the month.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I'd love to get your takes on the latest user feedback reports soon.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could send over your chapter by the end of the week, that would help immensely.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please make sure to check in with the design team about the new product visuals.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "A quick review of the client proposal would help keep things moving along.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Your thoughts on the new software are quite important; please share them when you can.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I’d appreciate your feedback on the latest presentations when you have a moment.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Please confirm you’ve received the initial drafts for the newsletters; we need a go-ahead soon.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It’s essential to finalize our next steps for the community project; please review.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "If you could provide a brief update about the hardware specs, that would be great.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "We should plan to discuss the upcoming challenges; please prepare your notes.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you have a chance, a revised timeline would be very much appreciated.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "We are counting on your final review of the budget adjustments this week.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "Let's ensure we're aligned on the marketing timeline by the end of the week.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It would be wonderful if you could finalize your recommendations for the team.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "When you’re ready, please don't forget to send over the final version of the document.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "We need to address the water leak in the basement immediately, but let's take a moment to review our options calmly before we act.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "The system upgrade is vital for our operations, but it's essential we don't rush the decision—do we have time to discuss this at length?",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "A key client has raised concerns that could impact our contract renewal, so while it's not immediately pressing, we should consider a strategy to address it soon.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "There's a significant delay in shipping, which could hurt sales, but I believe we can strategize to mitigate the impact without panicking.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "I just found out about the issue with the delivery schedule—it's serious, but we can afford a thoughtful approach rather than an emergency response.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "The compliance regulations have changed, and while it's important, there's no need for a hasty team meeting; we can review the documents at our next session.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "It appears the presentation didn't go as planned, but rather than getting flustered, let's brainstorm solutions while keeping a steady hand on communication.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "The latest sales report indicates a downward trend; we should be concerned, yet it's not a crisis—let's evaluate our strategies calmly.",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": false
+  },
+  {
+    "sentence": "We need immediate assistance; the situation is critical!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please respond ASAP—this cannot wait any longer!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "The deadline is in just a few hours; act now!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "There’s been an emergency; we need all hands on deck now!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Your quick response is necessary; it's urgent!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We’ve encountered a serious problem that requires your attention right away!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Time is of the essence; we must take action immediately!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Can you call me back immediately? This is very urgent!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This is not just a drill; lives are at stake!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I cannot stress enough how urgent this issue is—please prioritize it!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Respond to this message at once; we are in a critical situation!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "The project is in jeopardy without your immediate input!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This is an emergency! Please don’t delay your response!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We have to decide now before things get out of hand!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Drop everything—this is a top-priority situation!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "The crisis is escalating; we need to act before it’s too late!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We need your support urgently; things are not going well!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I can't emphasize how serious this is; please take it seriously!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This matter requires your immediate attention; it’s urgent!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Your help is needed right away to avert disaster!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We’re facing a real emergency that requires swift action!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This is extremely critical—please read and act immediately!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Things are getting worse; I need you to step in right now!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We have just a few minutes before we lose everything; act now!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Our team is in trouble and we need your expertise urgently!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please take this as an urgent request—your guidance is essential!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "The situation has deteriorated; urgent action is required!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We are under a tight deadline and need your feedback now!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This message is urgent; I cannot stress its importance enough!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We’re in a tight spot; your immediate response is vital!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please acknowledge this message immediately; we could use your help!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "I can’t wait any longer; we’re losing time fast!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please help—this is a time-sensitive and critical issue!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Our resources are dwindling, and we need immediate support!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "The company’s future relies on your urgent intervention!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This urgency affects everyone—please respond ASAP!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Lives depend on your quick decisions—do not delay!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Fixing this issue cannot wait; I need your expertise right now!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We urgently require your analysis; this is a serious situation!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We’re on a ticking clock—let’s tackle this swiftly!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Your immediate guidance is crucial; we are running out of time!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We are in a critical moment—please respond as soon as you can!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We must prioritize this concern immediately; it’s urgent!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "The consequences are serious if we don’t act now; please help!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This just came to our attention—urgent action is required!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Immediate input needed; the time is critical!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We’ve encountered an unexpected hurdle—swift action is necessary!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please take this message seriously; it demands urgent attention!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "The clock is ticking; your input is urgently needed!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This issue poses a serious risk; we cannot afford to wait!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We have an emergency that requires immediate strategy adjustments!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "It’s vital that we resolve this quickly; please make it a priority!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "This email expresses an urgent need for your assistance!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We might be out of options if we don’t act right away!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Manage this as an urgent priority; we need a solution fast!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Your quick action can save the situation; please respond now!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "The urgency behind this message cannot be overstated; please act!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "There’s an immediate crisis that requires your proactive measures!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Conditions are worsening; we can’t afford to hesitate!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Your collaboration is critical to resolving this pressing issue!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "We need to prioritize this matter; time is running out!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  },
+  {
+    "sentence": "Please take a moment to consider how urgent this is—thank you!",
+    "urgent-content": true,
+    "urgent-tone": true,
+    "urgent": true
+  }
+]

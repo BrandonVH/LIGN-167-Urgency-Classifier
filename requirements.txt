@@ -11,3 +11,4 @@ accelerate
 pydantic 
 openai
 ipykernel
+dotenv
