@@ -1,5 +1,9 @@
 # LIGN-167-Urgency-Classifier
 
+## Description
+
+This project tests whether urgency classifiers look past tone the way dispatchers and nurses do. We generate a balanced dataset of messages labeled for urgent content, urgent tone, and overall urgency. Then we fine-tune DistilBERT and measure its performance separately on each content–tone category instead of only on the full test set. A model that understands meaning should do about the same everywhere. A model that relies on tone should struggle when a calm message describes a real problem.
+
 ## Motivation
 
 The way someone asks for help does not always reflect how serious their situation is. A person in an emergency might sound calm or downplay the problem because of shock, politeness, or an inability to speak freely. Meanwhile, someone with a minor problem might exaggerate it.
